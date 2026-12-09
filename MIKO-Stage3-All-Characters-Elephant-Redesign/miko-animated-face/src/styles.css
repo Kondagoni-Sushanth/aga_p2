@@ -197,6 +197,44 @@ img, svg, video, canvas { max-width: 100%; display: block; }
 }
 .section-sub { text-align: center; color: var(--text-2); margin-bottom: 40px; }
 
+/* ============ AI TECHNOLOGY PAGE ============ */
+.ai-tech-intro {
+  padding: 160px 24px 60px;
+  text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  background:
+    radial-gradient(600px 400px at 20% 10%, rgba(128, 85, 245, 0.12), transparent 70%),
+    radial-gradient(600px 400px at 80% 20%, rgba(243, 168, 212, 0.16), transparent 70%);
+}
+.ai-how { padding: 40px 24px 100px; }
+.ai-how-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px;
+  width: min(1120px, 100%); margin: 0 auto;
+}
+.ai-how-card {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 12px;
+  padding: 30px 26px; border-radius: var(--radius-lg);
+  background: var(--white);
+  box-shadow: var(--shadow-soft);
+}
+.ai-how-num { font-size: 0.8rem; font-weight: 800; color: var(--purple); letter-spacing: 0.16em; }
+.ai-how-icon {
+  display: grid; place-items: center;
+  width: 50px; height: 50px; border-radius: 16px;
+  background: linear-gradient(135deg, var(--lavender), var(--soft-blue));
+  color: var(--purple);
+}
+.ai-how-card strong { font-size: 1.02rem; }
+.ai-how-card p { color: var(--text-2); font-size: 0.92rem; }
+.ai-privacy {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  margin: 36px auto 0; width: fit-content;
+  padding: 14px 24px; border-radius: 999px;
+  background: var(--lavender); color: var(--text);
+  font-weight: 600; font-size: 0.9rem;
+}
+.ai-privacy svg { color: var(--purple); }
+
 /* ============ HOW TO USE ============ */
 .how-to-use { padding: 100px 24px; }
 .how-steps {
