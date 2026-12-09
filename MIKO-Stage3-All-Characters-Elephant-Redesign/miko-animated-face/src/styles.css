@@ -235,6 +235,41 @@ img, svg, video, canvas { max-width: 100%; display: block; }
 }
 .ai-privacy svg { color: var(--purple); }
 
+.face-dots-demo {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 28px;
+  width: min(960px, 100%); margin: 40px auto 56px;
+  align-items: center;
+}
+.face-dots-card {
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+  padding: 32px; border-radius: var(--radius-lg);
+  background: var(--white);
+  box-shadow: var(--shadow-float);
+}
+.face-dots-svg { width: 100%; max-width: 300px; }
+.face-dots-caption { font-size: 0.82rem; color: var(--text-2); font-weight: 600; }
+.face-dot { animation: dotPulse 1.6s ease-in-out infinite; }
+@keyframes dotPulse {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+.face-scan { animation: scanMove 2.6s ease-in-out infinite; }
+@keyframes scanMove {
+  0% { transform: translateY(-10px); opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateY(100px); opacity: 0; }
+}
+.face-dots-explain { display: flex; flex-direction: column; gap: 18px; }
+.face-dots-point { padding-left: 18px; border-left: 3px solid var(--purple); }
+.face-dots-point strong { display: block; margin-bottom: 4px; }
+.face-dots-point p { color: var(--text-2); font-size: 0.92rem; }
+.ai-how-photo {
+  width: 100%; height: 160px; object-fit: cover;
+  border-radius: var(--radius-md);
+}
+.ai-how-body { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+
 /* ============ HOW TO USE ============ */
 .how-to-use { padding: 100px 24px; }
 .how-steps {
@@ -497,6 +532,7 @@ input[type='range'] { width: 100%; accent-color: var(--purple); }
   .studio-layout { grid-template-columns: 1fr; }
   .studio-stage { min-height: 380px; }
   .how-steps { grid-template-columns: 1fr; }
+  .face-dots-demo { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   .hero { padding-top: 120px; }
