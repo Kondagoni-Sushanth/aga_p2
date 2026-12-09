@@ -1,0 +1,100 @@
+{
+  "version": 3,
+  "characters": {
+    "monkey": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/monkey/head-base.svg",
+      "metadata": "/characters/monkey/metadata.json"
+    },
+    "elephant": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/elephant/head-base.svg",
+      "metadata": "/characters/elephant/metadata.json"
+    },
+    "cat": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/cat/head-base.svg",
+      "metadata": "/characters/cat/metadata.json"
+    },
+    "puppy": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/puppy/head-base.svg",
+      "metadata": "/characters/puppy/metadata.json"
+    },
+    "panda": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/panda/head-base.svg",
+      "metadata": "/characters/panda/metadata.json"
+    },
+    "lion": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/lion/head-base.svg",
+      "metadata": "/characters/lion/metadata.json"
+    },
+    "bunny": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/bunny/head-base.svg",
+      "metadata": "/characters/bunny/metadata.json"
+    },
+    "tomato": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/tomato/head-base.svg",
+      "metadata": "/characters/tomato/metadata.json"
+    },
+    "strawberry": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/strawberry/head-base.svg",
+      "metadata": "/characters/strawberry/metadata.json"
+    },
+    "pineapple": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/pineapple/head-base.svg",
+      "metadata": "/characters/pineapple/metadata.json"
+    },
+    "broccoli": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/broccoli/head-base.svg",
+      "metadata": "/characters/broccoli/metadata.json"
+    },
+    "orange": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/orange/head-base.svg",
+      "metadata": "/characters/orange/metadata.json"
+    },
+    "avocado": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/avocado/head-base.svg",
+      "metadata": "/characters/avocado/metadata.json"
+    },
+    "alien": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/alien/head-base.svg",
+      "metadata": "/characters/alien/metadata.json"
+    },
+    "dinosaur": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/dinosaur/head-base.svg",
+      "metadata": "/characters/dinosaur/metadata.json"
+    },
+    "monster": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/monster/head-base.svg",
+      "metadata": "/characters/monster/metadata.json"
+    },
+    "robot": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/robot/head-base.svg",
+      "metadata": "/characters/robot/metadata.json"
+    },
+    "ghost": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/ghost/head-base.svg",
+      "metadata": "/characters/ghost/metadata.json"
+    },
+    "dragon": {
+      "artwork": "layered-svg-head",
+      "headBase": "/characters/dragon/head-base.svg",
+      "metadata": "/characters/dragon/metadata.json"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "avocado",
+  "assetVersion": 3,
+  "artwork": "head-base.svg",
+  "layers": [
+    "head-base",
+    "eyes-live-canvas",
+    "eyelids-live-canvas",
+    "eyebrows-live-canvas",
+    "mouth-live-canvas"
+  ],
+  "facialRig": "src/engine/characterRigs.ts"
+}

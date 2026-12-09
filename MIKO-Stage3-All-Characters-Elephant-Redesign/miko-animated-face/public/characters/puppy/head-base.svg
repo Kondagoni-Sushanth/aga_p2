@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" role="img" aria-label="puppy character head artwork">
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".85" y2="1"><stop offset="0" stop-color="#e8c28e"/><stop offset=".62" stop-color="#e8c28e"/><stop offset="1" stop-color="#a47750"/></linearGradient><filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+<ellipse cx="200" cy="390" rx="128" ry="18" fill="#17212a" opacity=".12" filter="url(#shadow)"/>
+<path d="M55 130 Q35 250 100 275 Q120 220 105 145Z" fill="#9b6b4b"/><path d="M345 130 Q365 250 300 275 Q280 220 295 145Z" fill="#9b6b4b"/>
+<path d="M85 115 C35 48 18 102 38 240 C48 315 83 326 118 285 C145 365 255 365 282 285 C317 326 352 315 362 240 C382 102 365 48 315 115 C260 62 140 62 85 115Z" fill="url(#skin)" stroke="#a47750" stroke-width="9" stroke-linejoin="round"/>
+<path d="M115 115 Q155 72 200 83" fill="none" stroke="#fff" stroke-width="13" opacity=".12" stroke-linecap="round"/>
+</svg>

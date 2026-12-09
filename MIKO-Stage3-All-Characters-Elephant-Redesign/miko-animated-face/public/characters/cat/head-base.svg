@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" role="img" aria-label="cat character head artwork">
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".85" y2="1"><stop offset="0" stop-color="#efc38b"/><stop offset=".62" stop-color="#efc38b"/><stop offset="1" stop-color="#a96d45"/></linearGradient><filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+<ellipse cx="200" cy="390" rx="128" ry="18" fill="#17212a" opacity=".12" filter="url(#shadow)"/>
+<path d="M78 65 L130 116 L92 145Z" fill="#d98d91"/><path d="M322 65 L270 116 L308 145Z" fill="#d98d91"/>
+<path d="M70 160 L58 48 Q60 30 80 45 L145 108 Q200 78 255 108 L320 45 Q340 30 342 48 L330 160 C355 285 300 380 200 385 C100 380 45 285 70 160Z" fill="url(#skin)" stroke="#a96d45" stroke-width="9" stroke-linejoin="round"/>
+<path d="M115 115 Q155 72 200 83" fill="none" stroke="#fff" stroke-width="13" opacity=".12" stroke-linecap="round"/>
+</svg>
