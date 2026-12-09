@@ -93,22 +93,6 @@ function drawHead(ctx: CanvasRenderingContext2D): void {
   ctx.restore();
 }
 
-function drawFacePatch(ctx: CanvasRenderingContext2D): void {
-  ctx.beginPath();
-  ctx.moveTo(0, -0.39);
-  ctx.bezierCurveTo(0.17, -0.47, 0.37, -0.38, 0.37, -0.17);
-  ctx.bezierCurveTo(0.39, -0.02, 0.31, 0.08, 0.27, 0.20);
-  ctx.bezierCurveTo(0.24, 0.40, 0.12, 0.50, 0, 0.49);
-  ctx.bezierCurveTo(-0.12, 0.50, -0.24, 0.40, -0.27, 0.20);
-  ctx.bezierCurveTo(-0.31, 0.08, -0.39, -0.02, -0.37, -0.17);
-  ctx.bezierCurveTo(-0.37, -0.38, -0.17, -0.47, 0, -0.39);
-  ctx.closePath();
-  ctx.fillStyle = makeGradient(ctx, -0.08, -0.27, 0.01, 0.03, 0.08, 0.65, [
-    [0, '#fff5d6'], [0.45, '#f0ddb0'], [1, '#c7aa7d'],
-  ]);
-  ctx.fill();
-}
-
 function drawBrow(ctx: CanvasRenderingContext2D, x: number, y: number, side: -1 | 1, expression: FaceExpression): void {
   const raise = expression.browRaise * 0.055;
   const lower = expression.browDown * 0.035;
